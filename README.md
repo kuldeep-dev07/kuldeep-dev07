@@ -1,13 +1,8 @@
 # 👋 Hi, I'm Kuldeep Saini
 
-\<h3 align="center">
-&#x20; 💻 Full Stack Developer | 🤖 Exploring AI & Agentic Automation
-\</h3>
+\<h3 align="center">   💻 Full Stack Developer | 🤖 Exploring AI & Agentic Automation \</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=kuldeep-dev07&label=PROFILE%20VIEWS&color=00BFFF&style=for-the-badge](https://komarev.com/ghpvc/?username=kuldeep-dev07\&label=PROFILE%20VIEWS\&color=00BFFF\&style=for-the-badge)" alt="Profile Views"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/kuldeep-dev07?label=FOLLOWERS&style=for-the-badge&color=A855F7](https://img.shields.io/github/followers/kuldeep-dev07?label=FOLLOWERS\&style=for-the-badge\&color=A855F7)" alt="Followers"/>
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=kuldeep-dev07&label=PROFILE%20VIEWS&color=00BFFF&style=for-the-badge](https://komarev.com/ghpvc/?username=kuldeep-dev07\&label=PROFILE%20VIEWS\&color=00BFFF\&style=for-the-badge)" alt="Profile Views"/>   \<img src="[https://img.shields.io/github/followers/kuldeep-dev07?label=FOLLOWERS&style=for-the-badge&color=A855F7](https://img.shields.io/github/followers/kuldeep-dev07?label=FOLLOWERS\&style=for-the-badge\&color=A855F7)" alt="Followers"/> \</p>
 
 \<p align="center">
 &#x20; \<b>Code. Learn. Build. Repeat. 🚀\</b>
@@ -48,18 +43,13 @@
 
 ## 🛠️ Languages & Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,java,python,git,github,firebase,gcp,redis,tailwind,figma,photoshop,arduino,blender,unity&perline=7](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,java,python,git,github,firebase,gcp,redis,tailwind,figma,photoshop,arduino,blender,unity\&perline=7)" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,java,python,git,github,firebase,gcp,redis,tailwind,figma,photoshop,arduino,blender,unity&perline=7](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,java,python,git,github,firebase,gcp,redis,tailwind,figma,photoshop,arduino,blender,unity\&perline=7)" /> \</p>
 
 ---
 
 # 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=kuldeep-dev07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=kuldeep-dev07\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeep-dev07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeep-dev07\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=kuldeep-dev07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=kuldeep-dev07\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeep-dev07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeep-dev07\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
 
 ---
 
@@ -75,42 +65,31 @@
 
 ## 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=kuldeep-dev07&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=FFB347&currStreakLabel=00BFFF](https://github-readme-streak-stats.herokuapp.com/?user=kuldeep-dev07\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A855F7\&fire=FFB347\&currStreakLabel=00BFFF)" alt="Contribution Streak"/>
-\</p>
+\<p align="center">   \<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=kuldeep-dev07&theme=tokyonight&hide_border=true&background=0D1117&ring=A855F7&fire=FFB347&currStreakLabel=00BFFF](https://github-readme-streak-stats.herokuapp.com/?user=kuldeep-dev07\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A855F7\&fire=FFB347\&currStreakLabel=00BFFF)" alt="Contribution Streak"/> \</p>
 
 ---
 
 ## 📈 Contribution Activity Graph
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=kuldeep-dev07&bg_color=0D1117&color=00BFFF&line=A855F7&point=00D6A3&area=true&area_color=163B60&hide_border=true&custom_title=Contribution%20Activity%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=kuldeep-dev07\&bg_color=0D1117\&color=00BFFF\&line=A855F7\&point=00D6A3\&area=true\&area_color=163B60\&hide_border=true\&custom_title=Contribution%20Activity%20Graph)" alt="Contribution Activity Graph"/>
-\</p>
+\<p align="center">   \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=kuldeep-dev07&bg_color=0D1117&color=00BFFF&line=A855F7&point=00D6A3&area=true&area_color=163B60&hide_border=true&custom_title=Contribution%20Activity%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=kuldeep-dev07\&bg_color=0D1117\&color=00BFFF\&line=A855F7\&point=00D6A3\&area=true\&area_color=163B60\&hide_border=true\&custom_title=Contribution%20Activity%20Graph)" alt="Contribution Activity Graph"/> \</p>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=kuldeep-dev07&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1&column=6](https://github-profile-trophy.vercel.app/?username=kuldeep-dev07\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=10\&row=1\&column=6)" alt="GitHub Trophies"/>
-\</p>
+\<p align="center">   \<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=kuldeep-dev07&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1&column=6](https://github-profile-trophy.vercel.app/?username=kuldeep-dev07\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=10\&row=1\&column=6)" alt="GitHub Trophies"/> \</p>
 
 ---
 
 # 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="100%">
+\<table> \<tr> \<td width="100%">
 
 ### 🍽️ Masala Mahal — Restaurant Management Web Application
 
 A full stack restaurant web application currently under development.
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Project-Full%20Stack-00BFFF?style=flat-square](https://img.shields.io/badge/Project-Full%20Stack-00BFFF?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Category-Restaurant%20Management-A855F7?style=flat-square](https://img.shields.io/badge/Category-Restaurant%20Management-A855F7?style=flat-square)"/>
-\</p>
+\<p>   \<img src="[https://img.shields.io/badge/Project-Full%20Stack-00BFFF?style=flat-square](https://img.shields.io/badge/Project-Full%20Stack-00BFFF?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Category-Restaurant%20Management-A855F7?style=flat-square](https://img.shields.io/badge/Category-Restaurant%20Management-A855F7?style=flat-square)"/> \</p>
 
 🔗 [**View Live Project**](https://masala-mahal-restaurant.netlify.app/)
 
@@ -120,9 +99,7 @@ A full stack restaurant web application currently under development.
 
 ## 📅 Contribution Overview
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuldeep-dev07&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuldeep-dev07\&theme=tokyonight)" alt="GitHub Contribution Overview"/>
-\</p>
+\<p align="center">   \<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuldeep-dev07&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuldeep-dev07\&theme=tokyonight)" alt="GitHub Contribution Overview"/> \</p>
 
 ---
 
