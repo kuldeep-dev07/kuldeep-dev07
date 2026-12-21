@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/kuldeep890/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@zindagikepanneq"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="mailto:kuldeep.katariya.in@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kuldeep.katariya.in@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://masala-mahal-restaurant.netlify.app/"><img src="https://img.shields.io/badge/Live_Project-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Live project" /></a>
 </p>
 
@@ -30,7 +30,7 @@
 - 👯 I’m looking to collaborate on **Full Stack & AI Projects**
 - 🤝 I’m looking for help with **RAG & AI Agent Development**
 - 💬 Ask me about **Full Stack Development**
-- 📫 How to reach me **kuldeep.katariya.in@gmail.com**
+- 📫 How to reach me **[kuldeep.katariya.in@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=kuldeep.katariya.in@gmail.com)**
 - ⚡ Fun fact **I’m always building something new.**
 
 ---
@@ -94,20 +94,20 @@
 
 ### 📈 Contribution Activity Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kuldeep-dev07&bg_color=0D1117&color=22D3EE&line=7C3AED&point=F59E0B&area=true&area_color=7C3AED&hide_border=true" alt="Contribution activity graph" width="100%" />
-</p>
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"xyChart":{"backgroundColor":"#0D1117","titleColor":"#22D3EE","xAxisLabelColor":"#E5E7EB","xAxisTickColor":"#7C3AED","xAxisLineColor":"#7C3AED","yAxisLabelColor":"#E5E7EB","yAxisTitleColor":"#E5E7EB","yAxisTickColor":"#7C3AED","yAxisLineColor":"#7C3AED","plotColorPalette":"#7C3AED, #F59E0B"}}}}%%
+xychart-beta
+    title "16 contributions in 2026 (as of 21 Dec)"
+    x-axis ["Sep", "Oct", "Nov", "Dec"]
+    y-axis "Contributions" 0 --> 12
+    bar [7, 0, 0, 9]
+    line [7, 0, 0, 9]
+```
 
 ### 🟪 Commit Graph
 
 <p align="center">
   <img src="https://ghchart.rshah.org/7C3AED/kuldeep-dev07" alt="Contribution calendar for the past year" width="100%" />
-</p>
-
-### 🏆 Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-trophies.vercel.app/?username=kuldeep-dev07&theme=tokyonight&no-frame=true&column=4&margin-w=8&margin-h=8" alt="GitHub trophies" /></a>
 </p>
 
 ---
