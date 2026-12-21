@@ -42,7 +42,7 @@
     <td width="50%" valign="top">
       <h3 align="center">🍛 Masala Mahal</h3>
       <p>A restaurant website with a menu, table reservation section and a built-in AI assistant that answers questions about dishes, timings and tables.</p>
-      <p><b>Stack:</b> HTML, CSS, JavaScript, n8n, Gemini</p>
+      <p><b>Stack:</b> HTML, CSS, JavaScript, N8N</p>
       <p align="center">
         <a href="https://masala-mahal-restaurant.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Masala Mahal live demo" /></a>
       </p>
