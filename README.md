@@ -1,56 +1,75 @@
-# 👋 Hi, I'm Kuldeep Saini
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:06B6D4&height=210&section=header&text=Kuldeep%20Saini&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Full%20Stack%20Developer%20from%20India&descSize=19&descAlignY=58" alt="Kuldeep Saini, Full Stack Developer from India" width="100%" />
+</p>
 
-### 💻 Full Stack Developer | Exploring AI & Agentic Automation
+<h1 align="center">Hi 👋, I'm Kuldeep Saini</h1>
+<h3 align="center">A passionate Full Stack developer from India</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kuldeep-dev07&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/kuldeep-dev07?label=Followers&style=flat&color=blue" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/kuldeep-dev07?style=flat&label=Total%20Stars&color=yellow" alt="GitHub Stars" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=Building+Full+Stack+Web+Apps;Exploring+AI+Agents+and+RAG;Learning+LangChain+and+Vector+Databases;Always+building+something+new" alt="Building full stack apps and exploring AI agents" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/kuldeep890/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@zindagikepanneq"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="mailto:kuldeep.katariya.in@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://masala-mahal-restaurant.netlify.app/"><img src="https://img.shields.io/badge/Live_Project-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Live project" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kuldeep-dev07&label=Profile%20views&color=7C3AED&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/kuldeep-dev07?label=Followers&style=flat&color=06B6D4" alt="Followers" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🔭 Currently working on a **Full Stack Restaurant Management Web Application**
-- 🌱 Learning **RAG, LangChain, AI Agents, LLMs & Vector Databases**
-- 👯 Looking to collaborate on **Full Stack & AI Projects**
-- 🤝 Exploring **RAG Pipelines & AI Agent Development**
+- 🔭 I’m currently working on [Full Stack Web App](https://masala-mahal-restaurant.netlify.app/)
+- 🌱 I’m currently learning **RAG, LangChain, AI Agents, LLMs, Vector Databases**
+- 👯 I’m looking to collaborate on **Full Stack & AI Projects**
+- 🤝 I’m looking for help with **RAG & AI Agent Development**
 - 💬 Ask me about **Full Stack Development**
-- 📫 Reach me at **kuldeep.katariya.in@gmail.com**
-- ⚡ Fun fact: **I'm always building something new.**
+- 📫 How to reach me **kuldeep.katariya.in@gmail.com**
+- ⚡ Fun fact **I’m always building something new.**
 
 ---
 
-## 🌐 Connect With Me
+## 🌟 Featured Projects
 
-<p align="left">
-<a href="https://linkedin.com/in/kuldeep890/" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
-</a>
-<a href="https://www.youtube.com/@zindagikepanneq" target="_blank">
-<img src="https://skillicons.dev/icons?i=youtube" height="40" alt="YouTube"/>
-</a>
-<a href="mailto:kuldeep.katariya.in@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email"/>
-</a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🍛 Masala Mahal</h3>
+      <p>A restaurant website with a menu, table reservation section and a built-in AI assistant that answers questions about dishes, timings and tables.</p>
+      <p><b>Stack:</b> HTML, CSS, JavaScript, n8n, Gemini</p>
+      <p align="center">
+        <a href="https://masala-mahal-restaurant.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Masala Mahal live demo" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🩺 HealthAware AI</h3>
+      <p>A multilingual health awareness assistant for rural and underserved communities, with a safety filter and emergency detection.</p>
+      <p><b>Stack:</b> Python, Streamlit, LLM API, Pytest</p>
+      <p align="center">
+        <a href="https://github.com/kuldeep-dev07/Health-Awareness-"><img src="https://img.shields.io/badge/Source_Code-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="HealthAware AI source code" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Languages and Tools
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,java,python,git,github,firebase,gcp,redis,tailwind,figma,photoshop,arduino,blender,unity" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,tailwind,nodejs,express,mongodb&perline=10" alt="Python, Java, JavaScript, HTML, CSS, React, Tailwind, Node.js, Express, MongoDB" />
 </p>
-
-### 🤖 AI & Automation (Currently Exploring)
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python" height="40" alt="Python"/>
-<img src="https://img.shields.io/badge/RAG-Exploring-blueviolet?style=for-the-badge" height="28" alt="RAG"/>
-<img src="https://img.shields.io/badge/LLMs-Exploring-blue?style=for-the-badge" height="28" alt="LLMs"/>
-<img src="https://img.shields.io/badge/AI%20Agents-Learning-orange?style=for-the-badge" height="28" alt="AI Agents"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,redis,firebase,gcp,git,figma,ps,blender,unity,arduino&perline=10" alt="MySQL, Redis, Firebase, Google Cloud, Git, Figma, Photoshop, Blender, Unity, Arduino" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
 </p>
 
 ---
@@ -58,65 +77,43 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kuldeep-dev07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeep-dev07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkuldeep-dev07&query=%24.public_repos&label=Total%20Repos&style=for-the-badge&color=7C3AED&logo=github" alt="Total public repositories" />
+  <img src="https://img.shields.io/github/stars/kuldeep-dev07?affiliations=OWNER&label=Stars%20Got&style=for-the-badge&color=F59E0B&logo=github" alt="Total stars received" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=kuldeep-dev07&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E5E7EB&icon_color=F59E0B" alt="GitHub stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=kuldeep-dev07&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E5E7EB" alt="Most used languages" />
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=kuldeep-dev07&hide_border=true&background=0D1117&stroke=7C3AED&ring=7C3AED&fire=F59E0B&currStreakNum=FFFFFF&sideNums=22D3EE&currStreakLabel=F59E0B&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak" />
+</p>
+
+### 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kuldeep-dev07&bg_color=0D1117&color=22D3EE&line=7C3AED&point=F59E0B&area=true&area_color=7C3AED&hide_border=true" alt="Contribution activity graph" width="100%" />
+</p>
+
+### 🟪 Commit Graph
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/7C3AED/kuldeep-dev07" alt="Contribution calendar for the past year" width="100%" />
+</p>
+
+### 🏆 Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-trophies.vercel.app/?username=kuldeep-dev07&theme=tokyonight&no-frame=true&column=4&margin-w=8&margin-h=8" alt="GitHub trophies" /></a>
 </p>
 
 ---
 
-## ⭐ GitHub Repository Statistics
+<h3 align="center">🤝 Let's build something together</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/github/repos/kuldeep-dev07?style=for-the-badge&logo=github&label=Public%20Repositories&color=blue" alt="Public Repositories"/>
-  <img src="https://img.shields.io/github/followers/kuldeep-dev07?style=for-the-badge&logo=github&label=Followers&color=green" alt="Followers"/>
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kuldeep-dev07&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-## 📈 Contribution Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kuldeep-dev07&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
-</p>
-
----
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kuldeep-dev07&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🍽️ Masala Mahal – Restaurant Management Web Application
-
-A full stack restaurant web application currently under development.
-
-🔗 **[View Live Project](https://masala-mahal-restaurant.netlify.app/)**
-
----
-
-## 💻 Contribution Overview
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kuldeep-dev07&theme=tokyonight" alt="Contribution Overview"/>
-</p>
-
----
-
-<p align="center">
-  <b>💡 Code. Learn. Build. Repeat.</b>
-  <br/>
-  Thanks for visiting my profile! ⭐
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:7C3AED&height=110&section=footer" alt="" width="100%" />
 </p>
